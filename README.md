@@ -1,0 +1,3 @@
+# WarpTimelineFix
+
+Fixes a bug that occurs when attempting to warp to another timeline. In the base game, the timeline switches as soon as the portal appears to start opening (at this time, it switches the timeline so that it can start pre-loading the new region). However, if the player does not go through the portal, then the timeline remains incorrect (although the effect of this cannot be observed until moving to another region or sheltering). This mod changes it so that the timeline does not switch until after the player fully enters the warp.
